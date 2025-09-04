@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# renv (プロジェクト専用のライブラリはGitに載せない)
+renv/llibrary/
+renv/staging/
